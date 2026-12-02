@@ -1,0 +1,1205 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Miss Glads — Cebu Eastern College</title>
+  <meta name="description"
+    content="Welcome to Ms. Gladymay Sadorra's classroom hub at Cebu Eastern College, Inc. Explore her campus journey, laboratory rules, classroom policies, what to bring, and how to reach out." />
+  <meta property="og:title" content="Miss Glads — Cebu Eastern College" />
+  <meta property="og:description"
+    content="Welcome to Ms. Gladymay Sadorra's classroom hub at Cebu Eastern College, Inc." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Google Fonts: Fraunces (headings) & Plus Jakarta Sans (body text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Our Custom Stylesheet -->
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+
+<body>
+  <!-- =========================================================
+         1. TOP NAVIGATION BAR (Logo + 5 Links + Say Hello Button)
+    ========================================================== -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <!-- Upper-Left Floral Monogram Logo -->
+      <a href="#home" class="logo-link" aria-label="Miss Glads Home">
+        <svg width="44" height="44" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#FDE7EF" stroke="#F4B8CE" stroke-width="2" />
+          <circle cx="24" cy="24" r="18" fill="#FFFFFF" stroke="#FAD6E4" stroke-width="1.5" />
+          <g transform="translate(37, 11)">
+            <ellipse cx="-4" cy="3" rx="3.5" ry="1.8" fill="#CBEAD9" transform="rotate(-25 -4 3)" />
+            <circle cx="0" cy="-3.2" r="2.6" fill="#F4A3C1" />
+            <circle cx="3" cy="-1" r="2.6" fill="#F9B8D0" />
+            <circle cx="1.8" cy="2.6" r="2.6" fill="#F4A3C1" />
+            <circle cx="-1.8" cy="2.6" r="2.6" fill="#F9B8D0" />
+            <circle cx="-3" cy="-1" r="2.6" fill="#F4A3C1" />
+            <circle cx="0" cy="0" r="1.7" fill="#FFE6B3" />
+          </g>
+          <text x="24" y="28.5" text-anchor="middle" fill="#C4386B" font-family="Fraunces, Georgia, serif"
+            font-size="15" font-weight="700" letter-spacing="-0.5">
+            GM
+          </text>
+        </svg>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#meet-your-teacher" class="nav-link">Meet Your Teacher</a>
+        <a href="#classroom-rules" class="nav-link">Classroom Rules &amp; Regulations</a>
+        <a href="#course" class="nav-link">Course</a>
+        <a href="#what-to-bring" class="nav-link">What to Bring</a>
+        <a href="#reach-me" class="nav-link">How to Reach Me</a>
+      </nav>
+
+      <!-- Primary Action Button + Mobile Menu Toggle -->
+      <div class="nav-actions">
+        <a href="#reach-me" class="btn btn-primary btn-sm hide-mobile">
+          <span>Say Hello</span>
+        </a>
+        <button type="button" id="mobile-menu-btn" class="menu-toggle" aria-expanded="false"
+          aria-label="Open navigation menu">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile Navigation" hidden>
+      <a href="#home" class="mobile-link active">Home</a>
+      <a href="#meet-your-teacher" class="mobile-link">Meet Your Teacher</a>
+      <a href="#classroom-rules" class="mobile-link">Classroom Rules &amp; Regulations</a>
+      <a href="#course" class="mobile-link">Course</a>
+      <a href="#what-to-bring" class="mobile-link">What to Bring</a>
+      <a href="#reach-me" class="mobile-link">How to Reach Me</a>
+      <a href="#reach-me" class="btn btn-primary mobile-cta">Say Hello</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+           2. HOME / HERO SECTION (Intro Left + Floral Circle Photo Right)
+      ========================================================== -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left Side: Greeting & Buttons -->
+          <div class="hero-text">
+            <p class="eyebrow-muted">
+              College of Information Technology · Cebu Eastern College, Inc. · Class Orientation Hub
+            </p>
+
+            <h1 class="hero-title">
+              Hello, Class! I’m <span class="accent-italic">Miss Glads</span>, and I’m so happy you’re here.
+            </h1>
+
+            <p class="hero-lead">
+              Welcome to the College of Information Technology at Cebu Eastern College, Inc.
+              Explore my campus journey alongside our class orientation—covering laboratory rules,
+              classroom policies, expectations, and grading components for a great semester together.
+            </p>
+
+            <div class="button-row">
+              <a href="#meet-your-teacher" class="btn btn-primary">
+                <span>Meet Me &amp; My CEC Journey</span>
+                <span aria-hidden="true">&#8600;</span>
+              </a>
+              <a href="#classroom-rules" class="btn btn-soft">
+                <span>Class Orientation &amp; Lab Rules</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Side: Circular Portrait with Floral Wreath Frame -->
+          <div class="hero-photo-wrap">
+            <div class="floral-frame-box">
+              <svg viewBox="0 0 400 400" aria-hidden="true" class="floral-svg">
+                <circle cx="200" cy="200" r="176" fill="none" stroke="#F4B8CE" stroke-width="2"
+                  stroke-dasharray="6 8" />
+                <circle cx="200" cy="200" r="164" fill="none" stroke="#FAD6E4" stroke-width="3" />
+
+                <!-- Top-Left Blossom Cluster -->
+                <g transform="translate(76, 86) rotate(-18)">
+                  <ellipse cx="-24" cy="10" rx="16" ry="7" fill="#CBEAD9" transform="rotate(-25 -24 10)" />
+                  <ellipse cx="14" cy="-22" rx="15" ry="6.5" fill="#CBEAD9" transform="rotate(35 14 -22)" />
+                  <circle cx="0" cy="-16" r="11" fill="#F9B8D0" />
+                  <circle cx="15" cy="-5" r="11" fill="#FBBED5" />
+                  <circle cx="9" cy="13" r="11" fill="#F9B8D0" />
+                  <circle cx="-9" cy="13" r="11" fill="#FBBED5" />
+                  <circle cx="-15" cy="-5" r="11" fill="#F9B8D0" />
+                  <circle cx="0" cy="0" r="7" fill="#FFE6B3" />
+                  <circle cx="0" cy="0" r="3" fill="#E38AAE" />
+                  <g transform="translate(30, -10) scale(0.62)">
+                    <circle cx="0" cy="-14" r="10" fill="#DFD4F7" />
+                    <circle cx="13" cy="-4" r="10" fill="#E8E0FA" />
+                    <circle cx="8" cy="11" r="10" fill="#DFD4F7" />
+                    <circle cx="-8" cy="11" r="10" fill="#E8E0FA" />
+                    <circle cx="-13" cy="-4" r="10" fill="#DFD4F7" />
+                    <circle cx="0" cy="0" r="6" fill="#FFF3D1" />
+                  </g>
+                </g>
+
+                <!-- Top-Right Blossom Bud -->
+                <g transform="translate(322, 84) rotate(24)">
+                  <ellipse cx="-16" cy="-4" rx="12" ry="5.5" fill="#CBEAD9" transform="rotate(-35 -16 -4)" />
+                  <ellipse cx="12" cy="12" rx="12" ry="5.5" fill="#CBEAD9" transform="rotate(40 12 12)" />
+                  <g transform="scale(0.76)">
+                    <circle cx="0" cy="-14" r="10" fill="#F7C7DA" />
+                    <circle cx="13" cy="-4" r="10" fill="#FDE1EC" />
+                    <circle cx="8" cy="11" r="10" fill="#F7C7DA" />
+                    <circle cx="-8" cy="11" r="10" fill="#FDE1EC" />
+                    <circle cx="-13" cy="-4" r="10" fill="#F7C7DA" />
+                    <circle cx="0" cy="0" r="6" fill="#FFE6B3" />
+                  </g>
+                </g>
+
+                <!-- Bottom-Right Main Blossom Cluster -->
+                <g transform="translate(324, 314) rotate(12)">
+                  <ellipse cx="-26" cy="8" rx="16" ry="7" fill="#CBEAD9" transform="rotate(20 -26 8)" />
+                  <ellipse cx="12" cy="-24" rx="15" ry="6.5" fill="#BFE4D0" transform="rotate(-35 12 -24)" />
+                  <ellipse cx="24" cy="14" rx="14" ry="6" fill="#CBEAD9" transform="rotate(55 24 14)" />
+                  <circle cx="0" cy="-16" r="11.5" fill="#F4A3C1" />
+                  <circle cx="15" cy="-5" r="11.5" fill="#F9B8D0" />
+                  <circle cx="9" cy="13" r="11.5" fill="#F4A3C1" />
+                  <circle cx="-9" cy="13" r="11.5" fill="#F9B8D0" />
+                  <circle cx="-15" cy="-5" r="11.5" fill="#F4A3C1" />
+                  <circle cx="0" cy="0" r="7.5" fill="#FFE6B3" />
+                  <circle cx="0" cy="0" r="3.2" fill="#C4386B" />
+                  <g transform="translate(-26, -18) scale(0.65)">
+                    <circle cx="0" cy="-14" r="10" fill="#FAD3BC" />
+                    <circle cx="13" cy="-4" r="10" fill="#FDE2D1" />
+                    <circle cx="8" cy="11" r="10" fill="#FAD3BC" />
+                    <circle cx="-8" cy="11" r="10" fill="#FDE2D1" />
+                    <circle cx="-13" cy="-4" r="10" fill="#FAD3BC" />
+                    <circle cx="0" cy="0" r="6" fill="#FFF3D1" />
+                  </g>
+                </g>
+
+                <!-- Bottom-Left Blossom -->
+                <g transform="translate(76, 312) rotate(-14)">
+                  <ellipse cx="-14" cy="-12" rx="12" ry="5.5" fill="#CBEAD9" transform="rotate(-40 -14 -12)" />
+                  <g transform="scale(0.72)">
+                    <circle cx="0" cy="-14" r="10" fill="#FBBED5" />
+                    <circle cx="13" cy="-4" r="10" fill="#FDE7EF" />
+                    <circle cx="8" cy="11" r="10" fill="#FBBED5" />
+                    <circle cx="-8" cy="11" r="10" fill="#FDE7EF" />
+                    <circle cx="-13" cy="-4" r="10" fill="#FBBED5" />
+                    <circle cx="0" cy="0" r="6" fill="#FFE6B3" />
+                  </g>
+                </g>
+
+                <!-- Petal Accent Dots -->
+                <circle cx="200" cy="24" r="4.5" fill="#F4A3C1" />
+                <circle cx="215" cy="28" r="3" fill="#DFD4F7" />
+                <circle cx="185" cy="28" r="3" fill="#CBEAD9" />
+                <circle cx="200" cy="376" r="4.5" fill="#F4A3C1" />
+                <circle cx="186" cy="372" r="3" fill="#FAD3BC" />
+                <circle cx="214" cy="372" r="3" fill="#DFD4F7" />
+              </svg>
+
+              <div class="circle-portrait">
+                <img src="src/assets/images/myface.jpg"
+                  alt="Ms. Glady May Sadorra smiling in a sunlit Cebu Eastern College classroom"
+                  referrerpolicy="no-referrer" />
+              </div>
+            </div>
+
+            <p class="portrait-name">Ms. Gladymay S. Sadorra</p>
+            <p class="portrait-role">IT Instructor · Cebu Eastern College, Inc.</p>
+          </div>
+        </div>
+
+        <!-- 4 Highlight Cards Below Hero -->
+        <div class="highlights-grid">
+          <div class="highlight-card">
+            <p class="highlight-value">Lab Guidelines</p>
+            <p class="highlight-label">Safe &amp; Organized IT Lab Use</p>
+          </div>
+          <div class="highlight-card">
+            <p class="highlight-value">Class Policies</p>
+            <p class="highlight-label">Respect, Punctuality &amp; Focus</p>
+          </div>
+          <div class="highlight-card">
+            <p class="highlight-value">Clear Grading &amp; Expectations</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gentle Scrolling Ribbon -->
+      <div class="marquee-ribbon" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Be Punctual</span>
+          <span>&#10022;</span>
+          <span>Be Attentive</span>
+          <span>&#10022;</span>
+          <span>Learn with Initiative</span>
+          <span>&#10022;</span>
+          <span>Explore &amp; Practice</span>
+          <span>&#10022;</span>
+          <span>Respect Everyone</span>
+          <span>&#10022;</span>
+          <span>Save Work on GitHub &amp; Drive</span>
+          <span>&#10022;</span>
+          <span>Be Punctual</span>
+          <span>&#10022;</span>
+          <span>Be Attentive</span>
+          <span>&#10022;</span>
+          <span>Learn with Initiative</span>
+          <span>&#10022;</span>
+          <span>Explore &amp; Practice</span>
+          <span>&#10022;</span>
+          <span>Respect Everyone</span>
+          <span>&#10022;</span>
+          <span>Save Work on GitHub &amp; Drive</span>
+          <span>&#10022;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+           3. MEET YOUR TEACHER & PHOTO CAROUSEL SECTION
+      ========================================================== -->
+    <section id="meet-your-teacher" class="section-block">
+      <div class="container">
+        <div class="section-split-header">
+          <div>
+            <p class="section-kicker">Meet Your Teacher · Self Introduction</p>
+            <h2 class="section-title">
+              “IT instructor by profession, frontend enthusiast by passion, event organizer by circumstance, and
+              professional overthinker by nature.”
+            </h2>
+          </div>
+          <p class="section-intro">
+            Hi, I’m Ms. Gladymay Sadorra—though my students call me
+            <strong>Miss Glads</strong>. I believe every
+            student blossoms when they feel heard, encouraged, and safe to try new ideas.
+          </p>
+        </div>
+
+        <!-- Interactive Fun Facts Cards (Click to Reveal) -->
+        <div class="facts-grid">
+          <button type="button" class="fact-card pastel-pink" aria-expanded="false">
+            <div class="fact-meta">
+              <span>Teacher Fun Fact</span>
+              <span class="fact-hint">Tap to reveal</span>
+            </div>
+            <h3 class="fact-question">What's your most-used keyboard shortcut in life?</h3>
+            <div class="fact-prompt">Click to uncover answer</div>
+            <div class="fact-answer" hidden>
+              <p class="fact-answer-text">
+                Ctrl + Z. Because sometimes, I just want to undo my decisions.
+              </p>
+            </div>
+          </button>
+
+          <button type="button" class="fact-card pastel-lavender" aria-expanded="false">
+            <div class="fact-meta">
+              <span>Teacher Fun Fact</span>
+              <span class="fact-hint">Tap to reveal</span>
+            </div>
+            <h3 class="fact-question">If your life were a computer program, what would its current status be?</h3>
+            <div class="fact-prompt">Click to uncover answer</div>
+            <div class="fact-answer" hidden>
+              <p class="fact-answer-text">
+                Still debugging, occasionally crashing, but definitely not giving up!
+              </p>
+            </div>
+          </button>
+
+          <button type="button" class="fact-card pastel-mint" aria-expanded="false">
+            <div class="fact-meta">
+              <span>Teacher Fun Fact</span>
+              <span class="fact-hint">Tap to reveal</span>
+            </div>
+            <h3 class="fact-question">What's the difference between you and your students?</h3>
+            <div class="fact-prompt">Click to uncover answer</div>
+            <div class="fact-answer" hidden>
+              <p class="fact-answer-text">
+                They're learning how to code, while I'm learning how to survive deadlines, lesson plans, and adulthood
+                all at once. HAHAHA!
+              </p>
+            </div>
+          </button>
+        </div>
+
+        <hr class="section-divider" />
+
+        <!--
+<div class="carousel-header">
+  <div>
+    <p class="section-kicker">Cebu Eastern College · Photo Carousel</p>
+    <h3 class="section-subtitle">Events &amp; Milestones I’ve Been Part Of</h3>
+  </div>
+
+  <div class="filter-pills" role="tablist" aria-label="Filter campus event photos">
+    <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+      All Moments
+    </button>
+    <button type="button" class="filter-btn" data-filter="Campus Events" role="tab" aria-selected="false">
+      Campus Events
+    </button>
+    <button type="button" class="filter-btn" data-filter="Classroom Life" role="tab" aria-selected="false">
+      Classroom Life
+    </button>
+    <button type="button" class="filter-btn" data-filter="Celebrations" role="tab" aria-selected="false">
+      Celebrations
+    </button>
+  </div>
+</div>
+
+<div id="carousel-track" class="carousel-track" role="region" aria-label="Campus events photo carousel">
+
+  <article class="carousel-card active" data-category="Campus Events">
+    <button type="button" class="carousel-img-btn"
+      data-src="src/assets/images/cec_event_foundation_day_1795594497614.jpg"
+      data-title="CEC Foundation Day & Cultural Parade"
+      data-meta="Campus Events · 2025 · CEC Heritage Courtyard">
+
+      <img src="src/assets/images/cec_event_foundation_day_1795594497614.jpg"
+        alt="Students and teachers celebrating Cebu Eastern College Foundation Day with a cultural parade"
+        referrerpolicy="no-referrer" />
+
+      <span class="expand-badge" aria-hidden="true">&#x26F6;</span>
+
+      <div class="carousel-caption">
+        <p class="carousel-meta">Campus Events · 2025 · CEC Heritage Courtyard</p>
+        <h4>CEC Foundation Day &amp; Cultural Parade</h4>
+      </div>
+    </button>
+  </article>
+
+  <article class="carousel-card" data-category="Classroom Life">
+    <button type="button" class="carousel-img-btn"
+      data-src="src/assets/images/cec_event_classroom_workshop_1795594499472.jpg"
+      data-title="Collaborative Mind-Mapping Workshop"
+      data-meta="Classroom Life · 2025 · Room 204, Main Building">
+
+      <img src="src/assets/images/cec_event_classroom_workshop_1795594499472.jpg"
+        alt="Teacher guiding smiling students working together around a table"
+        referrerpolicy="no-referrer" />
+
+      <span class="expand-badge" aria-hidden="true">&#x26F6;</span>
+
+      <div class="carousel-caption">
+        <p class="carousel-meta">Classroom Life · 2025 · Room 204, Main Building</p>
+        <h4>Collaborative Mind-Mapping Workshop</h4>
+      </div>
+    </button>
+  </article>
+
+  <article class="carousel-card" data-category="Celebrations">
+    <button type="button" class="carousel-img-btn"
+      data-src="src/assets/images/cec_event_recognition_ceremony_1795594498379.jpg"
+      data-title="Teachers’ Day & Academic Recognition"
+      data-meta="Celebrations · 2024 · CEC Auditorium">
+
+      <img src="src/assets/images/cec_event_recognition_ceremony_1795594498379.jpg"
+        alt="Smiling educators and applauding students gathered around a floral podium"
+        referrerpolicy="no-referrer" />
+
+      <span class="expand-badge" aria-hidden="true">&#x26F6;</span>
+
+      <div class="carousel-caption">
+        <p class="carousel-meta">Celebrations · 2024 · CEC Auditorium</p>
+        <h4>Teachers’ Day &amp; Academic Recognition</h4>
+      </div>
+    </button>
+  </article>
+
+  <article class="carousel-card" data-category="Campus Events">
+    <button type="button" class="carousel-img-btn"
+      data-src="src/assets/images/cec_event_academic_expo_1795594499116.jpg"
+      data-title="Student Innovation & Academic Fair"
+      data-meta="Campus Events · 2024 · CEC Campus Hallway">
+
+      <img src="src/assets/images/cec_event_academic_expo_1795594499116.jpg"
+        alt="Students presenting a project board to a smiling teacher in a sunlit hallway"
+        referrerpolicy="no-referrer" />
+
+      <span class="expand-badge" aria-hidden="true">&#x26F6;</span>
+
+      <div class="carousel-caption">
+        <p class="carousel-meta">Campus Events · 2024 · CEC Campus Hallway</p>
+        <h4>Student Innovation &amp; Academic Fair</h4>
+      </div>
+    </button>
+  </article>
+</div>
+
+<div class="carousel-controls">
+  <div id="carousel-dots" class="carousel-dots"></div>
+
+  <div class="carousel-nav-group">
+    <span id="carousel-counter" class="carousel-counter">1 / 4</span>
+
+    <button type="button" id="carousel-prev" class="circle-btn" aria-label="Previous photo">
+      &#8592;
+    </button>
+
+    <button type="button" id="carousel-next" class="circle-btn circle-btn-primary" aria-label="Next photo">
+      &#8594;
+    </button>
+  </div>
+</div>
+-->
+      </div>
+    </section>
+
+    <!-- =========================================================
+           4. CLASSROOM & LABORATORY RULES SECTION
+      ========================================================== -->
+    <section id="classroom-rules" class="section-block section-tinted">
+      <div class="container">
+        <div class="orientation-header">
+          <div>
+            <p class="section-kicker">
+              Class Orientation · College of Information Technology, Cebu Eastern College, Inc.
+            </p>
+            <h2 class="section-title">
+              Classroom Policies, Laboratory Rules, Expectations &amp; Grading System
+            </h2>
+            <p class="section-lead">
+              Our shared guidelines keep our Information Technology laboratories safe, our classes
+              focused, and every student set up for independent growth.
+            </p>
+          </div>
+
+          <div class="filter-pills bg-white" role="tablist" aria-label="Filter class orientation">
+            <button type="button" class="orientation-tab active" data-tab="all" role="tab" aria-selected="true">
+              All Orientation
+            </button>
+            <button type="button" class="orientation-tab" data-tab="lab" role="tab" aria-selected="false">
+              Laboratory Rules
+            </button>
+            <button type="button" class="orientation-tab" data-tab="classroom" role="tab" aria-selected="false">
+              Classroom Rules
+            </button>
+            <button type="button" class="orientation-tab" data-tab="expectations" role="tab" aria-selected="false">
+              Expectations
+            </button>
+            <button type="button" class="orientation-tab" data-tab="course" role="tab" aria-selected="false">
+              Course
+            </button>
+          </div>
+        </div>
+
+        <!-- Group 1: Laboratory Rules (8 Policies) -->
+        <div class="orientation-group" data-group="lab">
+          <div class="group-heading-row">
+            <h3 class="group-title">Laboratory Rules</h3>
+            <span class="group-note">College of Information Technology · 8 Policy Areas</span>
+          </div>
+
+          <div class="cards-grid-4">
+            <article class="policy-card pastel-pink">
+              <div class="policy-top">
+                <span class="policy-num">01.</span>
+              </div>
+              <h4>General Conduct</h4>
+              <ul class="bullet-list">
+                <li>Enter the lab quietly and orderly.</li>
+                <li>Follow all instructions given by the instructor or lab personnel.</li>
+                <li>Use computers only for academic purposes unless permission is given.</li>
+                <li>No running, shouting, or horseplay inside the lab.</li>
+              </ul>
+            </article>
+
+            <article class="policy-card pastel-lavender">
+              <div class="policy-top">
+                <span class="policy-num">02.</span>
+              </div>
+              <h4>Equipment Care</h4>
+              <ul class="bullet-list">
+                <li>Handle all equipment with care: computers, keyboards, mice, chairs, cables, and peripherals.</li>
+                <li>Do not switch PCs on or off unless instructed.</li>
+                <li>Report any damaged, missing, or malfunctioning equipment immediately.</li>
+                <li>Do not plug or unplug devices without permission.</li>
+              </ul>
+            </article>
+
+            <article class="policy-card pastel-peach">
+              <div class="policy-top">
+                <span class="policy-num">03.</span>
+              </div>
+              <h4>Food and Drinks</h4>
+              <ul class="bullet-list">
+                <li>Strictly no food or drinks inside the computer lab.</li>
+                <li>Liquids can damage equipment and cause accidents.</li>
+              </ul>
+            </article>
+
+            <article class="policy-card pastel-mint">
+              <div class="policy-top">
+                <span class="policy-num">04.</span>
+              </div>
+              <h4>Personal Belongings</h4>
+              <ul class="bullet-list">
+                <li>Keep bags, umbrellas, and personal belongings at the back or side of the classroom.</li>
+                <li>No phone use during class unless permitted by the instructor.</li>
+              </ul>
+            </article>
+
+            <article class="policy-card pastel-sky">
+              <div class="policy-top">
+                <span class="policy-num">05.</span>
+              </div>
+              <h4>Hardware and Software Use</h4>
+              <ul class="bullet-list">
+                <li>Access only teacher-approved websites.</li>
+                <li>Do not download, install, or uninstall software without permission.</li>
+                <li>Avoid accessing social media, games, or inappropriate content.</li>
+                <li>Insertion of flash drives is prohibited.</li>
+              </ul>
+            </article>
+
+            <article class="policy-card pastel-pink">
+              <div class="policy-top">
+                <span class="policy-num">06.</span>
+              </div>
+              <h4>Data Management</h4>
+              <ul class="bullet-list">
+                <li>Save work in GitHub or Google Drive to avoid data loss.</li>
+                <li>Do not delete or modify system files on the desktop.</li>
+              </ul>
+            </article>
+
+            <article class="policy-card pastel-lavender">
+              <div class="policy-top">
+                <span class="policy-num">07.</span>
+              </div>
+              <h4>Safety and Security</h4>
+              <ul class="bullet-list">
+                <li>Keep cables and wires organized and avoid tripping hazards.</li>
+                <li>Do not touch electrical outlets, power cords, or internal computer components.</li>
+                <li>No charging of phones.</li>
+              </ul>
+            </article>
+
+            <article class="policy-card pastel-mint">
+              <div class="policy-top">
+                <span class="policy-num">08.</span>
+              </div>
+              <h4>Laboratory Etiquette</h4>
+              <ul class="bullet-list">
+                <li>Speak softly to avoid disturbing others.</li>
+                <li>Maintain cleanliness: clean your workstation before leaving.</li>
+                <li>Push your chair back and turn off the monitor after use (if instructed).</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Group 2: Classroom Rules (7 Principles) -->
+        <div class="orientation-group" data-group="classroom">
+          <div class="group-heading-row">
+            <h3 class="group-title">Classroom Rules</h3>
+            <span class="group-note">Daily Lecture &amp; Activity Guidelines · 7 Principles</span>
+          </div>
+
+          <div class="cards-grid-4">
+            <article class="policy-card pastel-pink">
+              <div class="policy-top"><span class="policy-num">01.</span></div>
+              <h4>Respect Everyone</h4>
+              <ul class="bullet-list">
+                <li>Listen when others are speaking.</li>
+                <li>Avoid interrupting classmates or the teacher.</li>
+                <li>Use polite language at all times.</li>
+              </ul>
+            </article>
+
+            <article class="policy-card pastel-lavender">
+              <div class="policy-top"><span class="policy-num">02.</span></div>
+              <h4>Be Punctual</h4>
+              <ul class="bullet-list">
+                <li>Arrive on time for class.</li>
+                <li>Submit assignments and projects by the deadline.</li>
+              </ul>
+            </article>
+
+            <article class="policy-card pastel-mint">
+              <div class="policy-top"><span class="policy-num">03.</span></div>
+              <h4>Come Prepared</h4>
+              <ul class="bullet-list">
+                <li>Bring all necessary materials (notebooks, pens, devices).</li>
+                <li>Complete homework and readings before class.</li>
+              </ul>
+            </article>
+
+            <article class="policy-card pastel-peach">
+              <div class="policy-top"><span class="policy-num">04.</span></div>
+              <h4>Participate Actively</h4>
+              <ul class="bullet-list">
+                <li>Share ideas respectfully.</li>
+                <li>Engage in class discussions and activities.</li>
+                <li>Ask questions if you don’t understand a topic.</li>
+              </ul>
+            </article>
+
+            <article class="policy-card pastel-sky">
+              <div class="policy-top"><span class="policy-num">05.</span></div>
+              <h4>Follow Instructions</h4>
+              <ul class="bullet-list">
+                <li>Follow the teacher’s directions carefully.</li>
+                <li>Follow lab or activity guidelines for safety and efficiency.</li>
+              </ul>
+            </article>
+
+            <article class="policy-card pastel-pink">
+              <div class="policy-top"><span class="policy-num">06.</span></div>
+              <h4>Clean Your Area</h4>
+              <ul class="bullet-list">
+                <li>Dispose of trash properly.</li>
+                <li>Take care of classroom furniture and equipment.</li>
+                <li>Keep your personal area tidy.</li>
+              </ul>
+            </article>
+
+            <article class="policy-card pastel-lavender">
+              <div class="policy-top"><span class="policy-num">07.</span></div>
+              <h4>Be Responsible</h4>
+              <ul class="bullet-list">
+                <li>Use phones, tablets, or laptops only for class-related activities.</li>
+                <li>Avoid playing games or browsing unrelated content during lessons.</li>
+                <li>Pay attention during lessons.</li>
+                <li>No Cheating!</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Group 3: Expectations (Standalone) -->
+        <div class="orientation-group" data-group="expectations">
+          <div class="white-panel">
+            <div class="group-heading-row">
+              <div>
+                <p class="panel-kicker">Information Technology Mindset</p>
+                <h3 class="group-title">Expectations</h3>
+              </div>
+              <span class="group-note">Student Ownership &amp; Growth · 6 Core Reminders</span>
+            </div>
+            <ol class="expectations-list expectations-list-grid">
+              <li>
+                <span class="exp-num">01.</span>
+                <span>As an instructor, our primary role is to guide students toward foundational knowledge and a
+                  professional mindset.</span>
+              </li>
+              <li>
+                <span class="exp-num">02.</span>
+                <span>The subjects in the curriculum are introductory, meant to build essential concepts for deeper,
+                  independent learning.</span>
+              </li>
+              <li>
+                <span class="exp-num">03.</span>
+                <span>Students are expected to take responsibility for developing and polishing their skills beyond
+                  the classroom.</span>
+              </li>
+              <li>
+                <span class="exp-num">04.</span>
+                <span>In information technology, true growth comes from initiative, exploration, and continuous
+                  practice.</span>
+              </li>
+              <li>
+                <span class="exp-num">05.</span>
+                <span>We do not spoon-feed materials; instead, we provide the direction, resources, and guidance
+                  needed.</span>
+              </li>
+              <li>
+                <span class="exp-num">06.</span>
+                <span>Information technology students must take ownership of their learning and build their knowledge
+                  through effort and persistence.</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Group 4: Course (IT WST 12 + Visual Guide + Grading System) -->
+        <div id="course" class="orientation-group" data-group="course">
+          <div class="course-shell">
+            <!-- Course Banner: Code, Title, Pre-requisite, Description & Visual Illustration -->
+            <div class="course-hero-grid">
+              <div class="course-overview-card">
+                <p class="section-kicker">Course · Subject Overview</p>
+                <h3 class="course-main-title">Web Systems and Technologies</h3>
+
+                <div class="course-meta-pills">
+                  <div class="course-meta-pill pastel-pink">
+                    <span class="course-meta-label">Course Code</span>
+                    <strong class="course-meta-value">IT WST 12</strong>
+                  </div>
+                  <div class="course-meta-pill pastel-lavender">
+                    <span class="course-meta-label">Course Title</span>
+                    <strong class="course-meta-value">Web Systems and Technologies</strong>
+                  </div>
+                  <div class="course-meta-pill pastel-mint">
+                    <span class="course-meta-label">Pre-requisite(s)</span>
+                    <strong class="course-meta-value">IT IC 11</strong>
+                  </div>
+                </div>
+
+                <div class="course-description-box">
+                  <p class="panel-kicker">Course Description</p>
+                  <p class="course-description-text">
+                    This course provides a foundational understanding of web systems, technologies, and standards used
+                    to build modern websites and web applications. It introduces the client–server model, internet
+                    architecture, web development tools, HTML5, CSS3, basic JavaScript, responsive design, and web
+                    hosting. Students will learn to design, develop, and deploy functional and standards-compliant web
+                    pages.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Cute Pastel Illustration: Client–Server & Web Creation -->
+              <div class="course-visual-card" aria-hidden="true">
+                <svg viewBox="0 0 380 280" fill="none" xmlns="http://www.w3.org/2000/svg"
+                  class="course-illustration-svg">
+                  <!-- Soft Background Blobs -->
+                  <circle cx="95" cy="145" r="78" fill="#FDECF2" />
+                  <circle cx="285" cy="130" r="74" fill="#F3EEFF" />
+                  <circle cx="195" cy="215" r="52" fill="#EDF9F4" />
+
+                  <!-- Connection Arc (Client <-> Server) -->
+                  <path d="M138 112 C175 68, 215 68, 248 112" stroke="#C4386B" stroke-width="2.5" stroke-dasharray="6 6"
+                    stroke-linecap="round" />
+                  <path d="M248 148 C215 186, 175 186, 138 148" stroke="#7A5AF8" stroke-width="2.5"
+                    stroke-dasharray="6 6" stroke-linecap="round" />
+                  <circle cx="193" cy="82" r="14" fill="#FFFFFF" stroke="#F5D3E0" stroke-width="2" />
+                  <text x="193" y="86" text-anchor="middle" fill="#C4386B" font-family="Plus Jakarta Sans, sans-serif"
+                    font-size="9" font-weight="700">HTTP</text>
+
+                  <!-- Left: Student Browser Window -->
+                  <rect x="26" y="76" width="124" height="94" rx="14" fill="#FFFFFF" stroke="#F4B8CE"
+                    stroke-width="2" />
+                  <rect x="26" y="76" width="124" height="22" rx="14" fill="#FDE7EF" />
+                  <rect x="26" y="88" width="124" height="10" fill="#FDE7EF" />
+                  <circle cx="40" cy="87" r="3.5" fill="#F4A3C1" />
+                  <circle cx="51" cy="87" r="3.5" fill="#FFE6B3" />
+                  <circle cx="62" cy="87" r="3.5" fill="#CBEAD9" />
+                  <rect x="38" y="108" width="54" height="8" rx="4" fill="#F4A3C1" />
+                  <rect x="38" y="122" width="96" height="6" rx="3" fill="#DFD4F7" />
+                  <rect x="38" y="134" width="76" height="6" rx="3" fill="#CBEAD9" />
+                  <rect x="38" y="148" width="44" height="12" rx="6" fill="#C4386B" />
+
+                  <!-- Right: Cloud & Web Server -->
+                  <rect x="234" y="84" width="118" height="84" rx="14" fill="#FFFFFF" stroke="#DFD4F7"
+                    stroke-width="2" />
+                  <rect x="248" y="98" width="90" height="16" rx="8" fill="#F3EEFF" />
+                  <circle cx="259" cy="106" r="3" fill="#7A5AF8" />
+                  <rect x="268" y="104" width="52" height="4" rx="2" fill="#B9A6EC" />
+                  <rect x="248" y="120" width="90" height="16" rx="8" fill="#EDF9F4" />
+                  <circle cx="259" cy="128" r="3" fill="#43A077" />
+                  <rect x="268" y="126" width="46" height="4" rx="2" fill="#9BD7BA" />
+                  <rect x="248" y="142" width="90" height="16" rx="8" fill="#FFF3EB" />
+                  <circle cx="259" cy="150" r="3" fill="#E88B5A" />
+                  <rect x="268" y="148" width="58" height="4" rx="2" fill="#F2BE9E" />
+
+                  <!-- Floating Tech Badges -->
+                  <g transform="translate(52, 198)">
+                    <rect width="74" height="30" rx="15" fill="#FFFFFF" stroke="#F4B8CE" stroke-width="1.8" />
+                    <text x="37" y="19" text-anchor="middle" fill="#C4386B" font-family="Plus Jakarta Sans, sans-serif"
+                      font-size="11" font-weight="700">&lt;HTML5/&gt;</text>
+                  </g>
+                  <g transform="translate(152, 212)">
+                    <rect width="74" height="30" rx="15" fill="#FFFFFF" stroke="#DFD4F7" stroke-width="1.8" />
+                    <text x="37" y="19" text-anchor="middle" fill="#5A3F87" font-family="Plus Jakarta Sans, sans-serif"
+                      font-size="11" font-weight="700">{ CSS3 }</text>
+                  </g>
+                  <g transform="translate(252, 198)">
+                    <rect width="74" height="30" rx="15" fill="#FFFFFF" stroke="#CBEAD9" stroke-width="1.8" />
+                    <text x="37" y="19" text-anchor="middle" fill="#2F6B51" font-family="Plus Jakarta Sans, sans-serif"
+                      font-size="11" font-weight="700">JS ( )</text>
+                  </g>
+
+                  <!-- Sparkles -->
+                  <path d="M193 26 L196 34 L204 37 L196 40 L193 48 L190 40 L182 37 L190 34 Z" fill="#F4A3C1" />
+                  <circle cx="330" cy="54" r="5" fill="#FFE6B3" />
+                  <circle cx="58" cy="48" r="4" fill="#CBEAD9" />
+                </svg>
+                <p class="course-visual-caption">
+                  From writing your first HTML tag to publishing a responsive website online!
+                </p>
+              </div>
+            </div>
+
+            <!-- What Is WST All About + What Students Will Learn -->
+            <div class="wst-explainer-panel">
+              <div class="wst-about-banner">
+                <div>
+                  <p class="panel-kicker">What Is WST All About?</p>
+                  <h4 class="wst-about-title">Turning Ideas Into Interactive, Real-World Websites</h4>
+                  <p class="wst-about-text">
+                    <strong>Web Systems and Technologies (WST)</strong> is your gateway into how the modern internet
+                    works and how websites are crafted from scratch. Think of every website as a well-built café:
+                    <strong>HTML5</strong> is the sturdy structure and menu, <strong>CSS3</strong> is the pastel paint,
+                    layout, and cozy aesthetic, <strong>JavaScript</strong> brings buttons and animations to life, and
+                    <strong>Web Hosting</strong> opens the doors so anyone in the world can visit on a phone or laptop!
+                  </p>
+                </div>
+                <div class="wst-journey-steps" aria-label="Web building workflow">
+                  <span class="journey-pill pastel-pink">1. Structure</span>
+                  <span class="journey-arrow" aria-hidden="true">&#8594;</span>
+                  <span class="journey-pill pastel-lavender">2. Style</span>
+                  <span class="journey-arrow" aria-hidden="true">&#8594;</span>
+                  <span class="journey-pill pastel-mint">3. Interact</span>
+                  <span class="journey-arrow" aria-hidden="true">&#8594;</span>
+                  <span class="journey-pill pastel-sky">4. Deploy</span>
+                </div>
+              </div>
+
+              <div class="group-heading-row wst-learn-header">
+                <h4 class="wst-learn-title">What You Can Expect to Learn</h4>
+                <span class="group-note">6 Key Pillars of IT WST 12</span>
+              </div>
+
+              <div class="wst-topics-grid">
+                <!-- Topic 1 -->
+                <article class="wst-topic-card pastel-pink">
+                  <div class="wst-icon-badge" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                      <circle cx="16" cy="16" r="11" stroke="#C4386B" stroke-width="2" />
+                      <ellipse cx="16" cy="16" rx="5" ry="11" stroke="#C4386B" stroke-width="1.8" />
+                      <path d="M6 12 H26 M6 20 H26" stroke="#C4386B" stroke-width="1.8" />
+                    </svg>
+                  </div>
+                  <h5>Client–Server &amp; Internet Architecture</h5>
+                  <p>Discover how browsers, URLs, HTTP requests, and servers communicate behind every webpage you visit.
+                  </p>
+                </article>
+
+                <!-- Topic 2 -->
+                <article class="wst-topic-card pastel-lavender">
+                  <div class="wst-icon-badge" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                      <rect x="4" y="6" width="24" height="20" rx="5" stroke="#5A3F87" stroke-width="2" />
+                      <path d="M12 13 L8.5 16 L12 19 M20 13 L23.5 16 L20 19 M17.5 11.5 L14.5 20.5" stroke="#5A3F87"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <h5>HTML5 &amp; Web Standards</h5>
+                  <p>Build clean, semantic, and accessible page structures using headings, forms, media, and modern
+                    HTML5 tags.</p>
+                </article>
+
+                <!-- Topic 3 -->
+                <article class="wst-topic-card pastel-mint">
+                  <div class="wst-icon-badge" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                      <path
+                        d="M16 5 C9.9 5 5 9.6 5 15.2 C5 19 7.5 21 10.5 21 H13 C14.1 21 14.8 21.8 14.8 22.8 C14.8 25.1 16.5 27 19.2 27 C23.8 27 27 22.3 27 16 C27 9.9 22.1 5 16 5 Z"
+                        stroke="#2F6B51" stroke-width="2" />
+                      <circle cx="11" cy="13" r="1.8" fill="#2F6B51" />
+                      <circle cx="16" cy="10.5" r="1.8" fill="#C4386B" />
+                      <circle cx="21" cy="13" r="1.8" fill="#5A3F87" />
+                    </svg>
+                  </div>
+                  <h5>CSS3 Design &amp; Layout</h5>
+                  <p>Style pages with cohesive colors, typography, spacing, Flexbox, CSS Grid, and smooth visual polish.
+                  </p>
+                </article>
+
+                <!-- Topic 4 -->
+                <article class="wst-topic-card pastel-peach">
+                  <div class="wst-icon-badge" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                      <path d="M17.5 4 L8 17.5 H16 L14.5 28 L24 14.5 H16 L17.5 4 Z" stroke="#B55427" stroke-width="2"
+                        stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <h5>Basic JavaScript Interactivity</h5>
+                  <p>Make pages respond to clicks, tabs, toggles, and user input using foundational JavaScript logic.
+                  </p>
+                </article>
+
+                <!-- Topic 5 -->
+                <article class="wst-topic-card pastel-sky">
+                  <div class="wst-icon-badge" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                      <rect x="4" y="7" width="16" height="12" rx="2.5" stroke="#2C5E8A" stroke-width="2" />
+                      <path d="M9 23 H15 M12 19 V23" stroke="#2C5E8A" stroke-width="2" stroke-linecap="round" />
+                      <rect x="20" y="12" width="8" height="13" rx="2" fill="#FFFFFF" stroke="#2C5E8A"
+                        stroke-width="2" />
+                    </svg>
+                  </div>
+                  <h5>Responsive Design</h5>
+                  <p>Adapt your layouts gracefully so every project looks crisp on desktop monitors, tablets, and
+                    phones.</p>
+                </article>
+
+                <!-- Topic 6 -->
+                <article class="wst-topic-card pastel-pink">
+                  <div class="wst-icon-badge" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                      <path d="M16 5 C20.5 8.5 22 13.5 21 19 L16 22 L11 19 C10 13.5 11.5 8.5 16 5 Z" stroke="#C4386B"
+                        stroke-width="2" stroke-linejoin="round" />
+                      <circle cx="16" cy="13" r="2.2" fill="#C4386B" />
+                      <path d="M11 16.5 L7 19 L10 21 M21 16.5 L25 19 L22 21 M14 24.5 L16 27.5 L18 24.5" stroke="#C4386B"
+                        stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <h5>Dev Tools &amp; Web Hosting</h5>
+                  <p>Use code editors, browser DevTools, GitHub, and hosting platforms to debug and publish live
+                    websites.</p>
+                </article>
+              </div>
+            </div>
+
+            <!-- Grading System (Right After Course Explanation & Visuals) -->
+            <div id="grading-system" class="lavender-panel course-grading-panel">
+              <div class="group-heading-row">
+                <div>
+                  <p class="panel-kicker-purple">Course Assessment · IT WST 12</p>
+                  <h3 class="group-title">Grading System</h3>
+                </div>
+                <span class="group-note">Weighted Course Breakdown</span>
+              </div>
+
+              <!-- Visual Percentage Bar -->
+              <div class="grading-bar-track"
+                aria-label="Grading weight visual breakdown: 5% Attendance, 25% Written Works, 40% Major Performance, 30% Major Exam">
+                <div class="grading-bar-seg seg-attendance" style="width: 5%;" title="Attendance: 5%"></div>
+                <div class="grading-bar-seg seg-written" style="width: 25%;" title="Written Works: 25%">25%</div>
+                <div class="grading-bar-seg seg-performance" style="width: 40%;" title="Major Performance: 40%">40%
+                </div>
+                <div class="grading-bar-seg seg-exam" style="width: 30%;" title="Major Exam: 30%">30%</div>
+              </div>
+
+              <div class="grading-cards-grid">
+                <div class="grading-card">
+                  <div class="grading-card-top">
+                    <strong>Attendance</strong>
+                    <span class="grading-pct badge-mint">5%</span>
+                  </div>
+                  <p class="grading-card-desc">Consistent, punctual presence during lectures and laboratory sessions.
+                  </p>
+                </div>
+
+                <div class="grading-card">
+                  <div class="grading-card-top">
+                    <strong>Written Works</strong>
+                    <span class="grading-pct badge-lavender">25%</span>
+                  </div>
+                  <ul class="grading-sublist">
+                    <li>Quizzes</li>
+                    <li>Seatworks</li>
+                  </ul>
+                </div>
+
+                <div class="grading-card">
+                  <div class="grading-card-top">
+                    <strong>Major Performance</strong>
+                    <span class="grading-pct badge-pink">40%</span>
+                  </div>
+                  <ul class="grading-sublist">
+                    <li>Activities (Hands-on)</li>
+                    <li>Practical Exam</li>
+                  </ul>
+                </div>
+
+                <div class="grading-card">
+                  <div class="grading-card-top">
+                    <strong>Major Exam</strong>
+                    <span class="grading-pct badge-sky">30%</span>
+                  </div>
+                  <p class="grading-card-desc">Comprehensive term examination covering core WST concepts and standards.
+                  </p>
+                </div>
+              </div>
+
+              <div class="grading-total">
+                <span>Total Course Grade</span>
+                <strong>100%</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+           5. WHAT TO BRING SECTION (5 Essential Items)
+      ========================================================== -->
+    <section id="what-to-bring" class="section-block">
+      <div class="container">
+        <div class="section-header-narrow">
+          <p class="section-kicker">Class Preparation · Essentials</p>
+          <h2 class="section-title">What to Bring to Class</h2>
+          <p class="section-lead">
+            Come prepared each day with these five essential items so you are ready for lectures,
+            notes, and hands-on Information Technology activities.
+          </p>
+        </div>
+
+        <div class="bring-grid">
+          <article class="bring-card pastel-pink span-2">
+            <div class="policy-top"><span class="policy-num">01.</span></div>
+            <h3>At least 2–4 GB Flash Drive</h3>
+            <p>
+              Bring a working 2–4 GB (or larger) USB flash drive for personal backups outside the
+              laboratory, labeled clearly with your name.
+            </p>
+            <p class="bring-note">
+              Note: Inside the computer lab, always follow Hardware &amp; Software rules—save lab
+              work to GitHub or Google Drive.
+            </p>
+          </article>
+
+          <article class="bring-card pastel-lavender span-2">
+            <div class="policy-top"><span class="policy-num">02.</span></div>
+            <h3>Email Address Using Your Full Name</h3>
+            <p>
+              Make sure your email address clearly displays your full first and last name so
+              attendance, Google Drive sharing, and GitHub submissions are easy to verify.
+            </p>
+            <p class="bring-note">
+              Note: Example: juandelacruz@gmail.com instead of nicknames or gaming handles.
+            </p>
+          </article>
+
+          <article class="bring-card pastel-mint span-2">
+            <div class="policy-top"><span class="policy-num">03.</span></div>
+            <h3>Pen and Paper</h3>
+            <p>
+              Keep a reliable pen and notebook or sheet of paper in your bag for sketching
+              flowcharts, tracing logic, and jotting down quick reminders.
+            </p>
+            <p class="bring-note">
+              Note: Writing pseudocode on paper first makes coding on the computer much faster.
+            </p>
+          </article>
+
+          <article class="bring-card pastel-peach span-3">
+            <div class="policy-top"><span class="policy-num">04.</span></div>
+            <h3>Padlock and Key</h3>
+            <p>
+              Bring your own padlock and key to secure your assigned locker or storage
+              compartment for bags and valuables during laboratory sessions.
+            </p>
+            <p class="bring-note">
+              Note: Keep a spare key safely at home so you never get locked out before class.
+            </p>
+          </article>
+
+          <article class="bring-card pastel-sky span-3">
+            <div class="policy-top"><span class="policy-num">05.</span></div>
+            <h3>Presence of Mind!</h3>
+            <p>
+              Most importantly, arrive well-rested, attentive, and ready to think critically, ask
+              questions, and practice with purpose.
+            </p>
+            <p class="bring-note">
+              Note: Curiosity and focus are the best tools any Information Technology student can carry.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+           6. HOW TO REACH ME SECTION (Facebook + Hours + Campus)
+      ========================================================== -->
+    <section id="reach-me" class="section-block section-tinted-top">
+      <div class="container">
+        <div class="section-header-narrow">
+          <p class="section-kicker">How to Reach Me · Student &amp; Parent Desk</p>
+          <h2 class="section-title">My Messenger Are Always Open to You</h2>
+          <p class="section-lead">
+            Have a question about an assignment, or need extra guidance before a lab activity? Reach out on Facebook or
+            visit me during working
+            hours.
+          </p>
+        </div>
+
+        <div class="reach-grid">
+          <!-- Facebook Profile Card -->
+          <article class="reach-card white-panel">
+            <div>
+              <p class="panel-kicker">Facebook Profile</p>
+              <h3>Gladymay Sadorra · Facebook</h3>
+              <p class="reach-desc">
+                Send a message on Facebook for quick class questions, announcements, or updates.
+              </p>
+            </div>
+            <div class="button-row">
+              <a href="https://www.facebook.com/profile.php?id=61590050884974" target="_blank" rel="noopener noreferrer"
+                class="btn btn-primary btn-sm">
+                Open Facebook &#8599;
+              </a>
+              <button type="button" id="copy-fb-btn" class="btn btn-soft btn-sm"
+                data-url="https://www.facebook.com/profile.php?id=61590050884974">
+                Copy Link
+              </button>
+            </div>
+          </article>
+
+          <!-- Consultation Hours -->
+          <article class="reach-card pastel-lavender">
+            <div>
+              <p class="panel-kicker-purple">Working Hours</p>
+              <h3>Monday to Saturday · 7:30 AM - 9:00 PM</h3>
+              <p class="reach-desc">
+                Available in person at the Faculty Room.
+              </p>
+            </div>
+          </article>
+
+          <!-- Campus Home -->
+          <article class="reach-card pastel-mint">
+            <div>
+              <p class="panel-kicker-green">Reminders</p>
+              <h3>Please be reminded!</h3>
+              <p class="reach-desc">
+                I won't may be able to reply to your messages if I am busy teaching or in a meeting.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+         7. FOOTER
+    ========================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-name">Ms. Gladymay Sadorra</p>
+      </div>
+      <button type="button" id="back-to-top" class="btn btn-soft btn-sm">
+        Back to Top &#8593;
+      </button>
+    </div>
+  </footer>
+
+  <!-- Lightbox Popup for Fullscreen Carousel Photos -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" hidden>
+    <div class="lightbox-card">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close photo">
+        &#10005;
+      </button>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" src="" alt="" referrerpolicy="no-referrer" />
+      </div>
+      <div class="lightbox-footer">
+        <h4 id="lightbox-title"></h4>
+        <p id="lightbox-meta"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Our Vanilla JavaScript -->
+  <script src="src/script.js" defer></script>
+</body>
+
+</html>
